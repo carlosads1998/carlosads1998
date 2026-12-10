@@ -17,7 +17,7 @@
 ---
 
 ### 🚀 Projeto em Destaque
-- **[Bot Barbeiro (Guedes Barber)](https://github.com/carlosads1998/bot_barber):** Sistema de agendamento automatizado via WhatsApp Cloud API desenvolvido com Python e FastAPI, com gestão de horários, bloqueio de conflitos, painel web de agenda e integração com Google Calendar.
+- **[Bot Barbeiro](https://github.com/carlosads1998/bot_barber):** Sistema de agendamento automatizado via WhatsApp Cloud API desenvolvido com Python e FastAPI, com gestão de horários, bloqueio de conflitos, painel web de agenda e integração com Google Calendar.
 
 ---
 
