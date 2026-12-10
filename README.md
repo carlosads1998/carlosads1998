@@ -22,7 +22,7 @@
 
 ### 🚀 Experiência e Projetos em Destaque
 * **Desenvolvimento ServiceNow (ITSM & Portais):** Criação e manutenção de **Itens de Catálogo (Catalog Items)**, **Client Scripts**, **Script Includes**, integrações via **APIs REST** e construção de **dashboards** analíticos dentro da plataforma ServiceNow.
-* **REX — Portal de Experiência Digital (DEX):** Idealização e desenvolvimento de portal para monitoramento da experiência digital de ~50 mil estações de trabalho, com coleta automatizada via APIs REST (**Almaden** e **ServiceNow**), índice próprio (**Nota DEX**), alertas de hardware, autenticação **SSO Microsoft Entra ID (OIDC)**, banco **Oracle** e deploy em **Kubernetes** via **Azure DevOps**.
+* **DEX — Portal de Experiência Digital (DEX):** Idealização e desenvolvimento de portal para monitoramento da experiência digital de ~50 mil estações de trabalho, com coleta automatizada via APIs REST (**Almaden** e **ServiceNow**), índice próprio (**Nota DEX**), alertas de hardware, autenticação **SSO Microsoft Entra ID (OIDC)**, banco **Oracle** e deploy em **Kubernetes** via **Azure DevOps**.
 * **[Bot Barbeiro](https://github.com/carlosads1998/bot_barber):** Sistema de agendamento automatizado via **WhatsApp Cloud API** com **Python** e **FastAPI**, controle de conflitos, painel web de agenda e integração com **Google Calendar**.
 
 ---
