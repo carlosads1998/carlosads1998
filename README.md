@@ -17,12 +17,23 @@
 ---
 
 ### 🚀 Projeto em Destaque
-* **[Bot Barbeiro (Guedes Barber)](https://github.com/carlosads1998/bot_barber):** Sistema de agendamento automatizado via WhatsApp Cloud API desenvolvido com Python e FastAPI, com gestão de horários, bloqueio de conflitos, painel web de agenda e integração com Google Calendar.
+- **[Bot Barbeiro (Guedes Barber)](https://github.com/carlosads1998/bot_barber):** Sistema de agendamento automatizado via WhatsApp Cloud API desenvolvido com Python e FastAPI, com gestão de horários, bloqueio de conflitos, painel web de agenda e integração com Google Calendar.
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 🎯 Foco Atual
+- 💈 Desenvolvimento de bots de atendimento e agendamento automatizado com **WhatsApp Cloud API** e **FastAPI**
+- 📅 Integrações com APIs externas (**Google Calendar**) e deploys em nuvem (**Render**)
+- 💻 Construção de soluções web e automações em **Python** e **Django**
+
+---
+
+### 📫 Como falar comigo
 <p align="left">
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=carlosads1998&show_icons=true&theme=tokyonight&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=carlosads1998&layout=compact&theme=tokyonight" />
+  <a href="https://github.com/carlosads1998">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://bot-barber-pkay.onrender.com/chat">
+    <img src="https://img.shields.io/badge/Demo_Bot_Barbeiro-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
 </p>
