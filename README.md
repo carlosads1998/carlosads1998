@@ -1,11 +1,12 @@
 ### Olá, eu sou o Carlos Alex 👋
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e desenvolvedor focado em **backend, automações, ITSM e Digital Employee Experience (DEX)**.
+🎓 Formado em **Análise e Desenvolvimento de Sistemas (ADS)** e desenvolvedor especializado em **ServiceNow, backend, automações, ITSM e Digital Employee Experience (DEX)**.
 
 ---
 
 ### 🛠️ Tecnologias e Ferramentas
 <p align="left">
+  <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
@@ -19,9 +20,10 @@
 
 ---
 
-### 🚀 O que eu construo e entrego
-* **REX — Portal de Experiência Digital (DEX):** Idealização e desenvolvimento de portal para acompanhamento da experiência digital de ~50 mil estações de trabalho, com coleta automatizada via APIs REST (**Almaden** e **ServiceNow**), cálculo de índice próprio (**Nota DEX**), alertas de hardware, autenticação **SSO via Microsoft Entra ID (OIDC)**, persistência em **Oracle** e deploy em **Kubernetes** via **Azure DevOps**.
-* **[Bot Barbeiro (Guedes Barber)](https://github.com/carlosads1998/bot_barber):** Agendamento automatizado via **WhatsApp Cloud API** com **Python** e **FastAPI**, controle de conflitos, painel web de agenda e integração com **Google Calendar**.
+### 🚀 Experiência e Projetos em Destaque
+* **Desenvolvimento ServiceNow (ITSM & Portais):** Criação e manutenção de **Itens de Catálogo (Catalog Items)**, **Client Scripts**, **Script Includes**, integrações via **APIs REST** e construção de **dashboards** analíticos dentro da plataforma ServiceNow.
+* **REX — Portal de Experiência Digital (DEX):** Idealização e desenvolvimento de portal para monitoramento da experiência digital de ~50 mil estações de trabalho, com coleta automatizada via APIs REST (**Almaden** e **ServiceNow**), índice próprio (**Nota DEX**), alertas de hardware, autenticação **SSO Microsoft Entra ID (OIDC)**, banco **Oracle** e deploy em **Kubernetes** via **Azure DevOps**.
+* **[Bot Barbeiro](https://github.com/carlosads1998/bot_barber):** Sistema de agendamento automatizado via **WhatsApp Cloud API** com **Python** e **FastAPI**, controle de conflitos, painel web de agenda e integração com **Google Calendar**.
 
 ---
 
